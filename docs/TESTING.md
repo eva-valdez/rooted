@@ -1,0 +1,12 @@
+# Acceptance checklist (manual, not yet executed)
+- Open landing page and navigate to onboarding; submit a nickname and consent.
+- Confirm greeting changes with nickname and local time.
+- Submit check-in with low energy, 2 minutes, then update to high energy and 10 minutes. Verify recommendations fit total time and prior completions remain.
+- Complete an activity and rate helpfulness; verify Blueprint updates. Change rating and verify counts do not duplicate.
+- Generate a Compass plan and save reflection; verify journal entry is present. Delete it.
+- Complete a journey lesson, reload page, verify progress persists.
+- Check quiet mode and support links. Toggle adaptive accent colors.
+- Reload and verify data persists; export JSON; delete data and confirm onboarding resets.
+- Test mobile width, keyboard navigation, contrast, screen reader labels, and browser zoom.
+- Test GitHub Pages subpath, direct hash links and offline access after successful online load.
+- Use fictional data. Verify no wellness data goes over the network. Review content with a qualified professional before public release.
